@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spring Boot Calculator</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="calc-container">
+    <div class="calc-screen">
+        <div id="prev-op"></div>
+        <div id="current-op">0</div>
+    </div>
+
+    <div class="calc-grid">
+        <button class="btn-calc btn-utility" onclick="clearScreen()">C</button>
+        <button class="btn-calc btn-operator" onclick="setOperator('div')">/</button>
+        <button class="btn-calc btn-operator" onclick="setOperator('mul')">*</button>
+        <button class="btn-calc btn-operator" onclick="deleteLast()">x</button>
+
+        <button class="btn-calc" onclick="appendNumber('7')">7</button>
+        <button class="btn-calc" onclick="appendNumber('8')">8</button>
+        <button class="btn-calc" onclick="appendNumber('9')">9</button>
+        <button class="btn-calc btn-operator" onclick="setOperator('sub')">_</button>
+
+        <button class="btn-calc" onclick="appendNumber('4')">4</button>
+        <button class="btn-calc" onclick="appendNumber('5')">5</button>
+        <button class="btn-calc" onclick="appendNumber('6')">6</button>
+        <button class="btn-calc btn-operator" onclick="setOperator('add')">+</button>
+
+        <button class="btn-calc" onclick="appendNumber('1')">1</button>
+        <button class="btn-calc" onclick="appendNumber('2')">2</button>
+        <button class="btn-calc" onclick="appendNumber('3')">3</button>
+        <button class="btn-calc btn-equals" onclick="calculate()">=</button>
+
+        <button class="btn-calc btn-zero" onclick="appendNumber('0')">0</button>
+        <button class="btn-calc" onclick="appendNumber('.')">.</button>
+    </div>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
